@@ -1,0 +1,48 @@
+[versions]
+agp                 = "8.8.1"
+kotlin              = "1.9.24"
+coreKtx             = "1.13.1"
+junit               = "4.13.2"
+junitVersion        = "1.2.1"
+espressoCore        = "3.6.1"
+appcompat           = "1.7.0"
+material            = "1.12.0"
+activity            = "1.10.0"
+constraintlayout    = "2.2.0"
+googleServices      = "4.4.2"
+firebaseBom         = "33.7.0"
+gson                = "2.10.1"
+googleSignin        = "21.2.0"
+
+[libraries]
+# AndroidX
+androidx-core-ktx             = { group = "androidx.core",               name = "core-ktx",           version.ref = "coreKtx" }
+androidx-appcompat            = { group = "androidx.appcompat",           name = "appcompat",          version.ref = "appcompat" }
+androidx-activity             = { group = "androidx.activity",            name = "activity",           version.ref = "activity" }
+androidx-constraintlayout     = { group = "androidx.constraintlayout",   name = "constraintlayout",   version.ref = "constraintlayout" }
+
+# Material
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+# Testing
+junit                    = { group = "junit",                name = "junit",          version.ref = "junit" }
+androidx-junit           = { group = "androidx.test.ext",   name = "junit",          version.ref = "junitVersion" }
+androidx-espresso-core   = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+
+# Firebase
+firebase-bom       = { group = "com.google.firebase", name = "firebase-bom",       version.ref = "firebaseBom" }
+firebase-auth      = { group = "com.google.firebase", name = "firebase-auth" }
+firebase-firestore = { group = "com.google.firebase", name = "firebase-firestore" }
+firebase-storage   = { group = "com.google.firebase", name = "firebase-storage" }
+firebase-analytics = { group = "com.google.firebase", name = "firebase-analytics" }
+
+# Google
+google-signin = { group = "com.google.android.gms", name = "play-services-auth", version.ref = "googleSignin" }
+
+# JSON
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+
+[plugins]
+android-application  = { id = "com.android.application",          version.ref = "agp" }
+kotlin-android       = { id = "org.jetbrains.kotlin.android",     version.ref = "kotlin" }
+google-services      = { id = "com.google.gms.google-services",  version.ref = "googleServices" }

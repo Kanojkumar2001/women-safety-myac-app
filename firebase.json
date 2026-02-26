@@ -1,0 +1,11 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Women Safety App",
+        "supportEmail": "kanojkumar1431@gmail.com"
+      }
+    }
+  }
+}
